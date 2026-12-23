@@ -217,6 +217,37 @@ button:focus-visible {
   background: linear-gradient(180deg, #e7ffe8, #67ff9a);
 }
 
+.grc {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  margin-top: 8px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--neon-hot);
+  background: var(--card);
+  border: 1px solid rgba(120, 255, 170, 0.42);
+  box-shadow: 0 0 16px rgba(40, 255, 120, 0.12);
+}
+
+.grc:hover,
+.grc:focus-visible {
+  border-color: var(--neon);
+  box-shadow: 0 0 22px rgba(70, 255, 140, 0.32);
+}
+
+.grc .kicker {
+  color: var(--dim);
+}
+
+.grc .who {
+  color: var(--neon-hot);
+  text-align: right;
+}
+
 .kicker {
   font-size: 0.72rem;
   letter-spacing: 0.14em;
@@ -307,6 +338,15 @@ button:focus-visible {
     max-height: none;
   }
 
+  .grc {
+    flex-wrap: wrap;
+    row-gap: 2px;
+  }
+
+  .grc .who {
+    text-align: left;
+  }
+
   .repo p {
     display: none;
   }
@@ -335,6 +375,12 @@ button:focus-visible {
 
   .profile {
     min-height: 44px;
+    padding: 6px 12px;
+  }
+
+  .grc {
+    min-height: 44px;
+    margin-top: 6px;
     padding: 6px 12px;
   }
 
@@ -380,6 +426,12 @@ button:focus-visible {
 
   .profile {
     min-height: 44px;
+    padding: 8px 12px;
+  }
+
+  .grc {
+    min-height: 44px;
+    margin-top: 6px;
     padding: 8px 12px;
   }
 
